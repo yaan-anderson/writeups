@@ -78,3 +78,15 @@ Sem uma política de firewall ativa para filtrar o tráfego de entrada, qualquer
 3. **Valide a correção:** Execute `sudo ufw status verbose` para confirmar que o status está ativo e rode `sudo lynis audit system` novamente para verificar que o alerta `FIRE-4512` foi eliminado e o **Hardening Index** aumentou.
 
 
+
+
+
+
+<img width="377" height="271" alt="hardening_index" src="https://github.com/user-attachments/assets/358dd074-71b9-4d56-b47e-4df956f16cd2" />
+
+<img width="386" height="272" alt="relatorio_warnings_suggestions" src="https://github.com/user-attachments/assets/e7f353b1-7a6c-4871-ae11-ffa84fa1f862" />
+
+<img width="349" height="268" alt="ativando_firewall" src="https://github.com/user-attachments/assets/a935f75b-3037-4485-bfae-ad4580e34fc1" />
+
+<img width="353" height="271" alt="relatorio_corrigido" src="https://github.com/user-attachments/assets/aed156ed-7a97-4207-aa66-c51e56248f2b" />
+
