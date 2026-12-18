@@ -32,10 +32,19 @@ Qualquer pessoa conectada à mesma rede Wi-Fi pública (como em cafés, aeroport
 1. **Habilitar HTTPS (TLS):** Configurar um certificado digital SSL/TLS (via proxy reverso como Nginx ou Caddy na frente da aplicação) para criptografar toda a comunicação entre o navegador e o servidor.
 2. **Bloquear tráfego HTTP puro:** Redirecionar automaticamente qualquer tentativa de acesso via HTTP para HTTPS e ativar o cabeçalho de segurança **HSTS** (*HTTP Strict Transport Security*) para impedir que o navegador envie dados sem criptografia.
 
-![Docker Ativo](print_docker.png)
 
-![Varredura Nmap](print_nmap.png)
+<img width="723" height="283" alt="print_docker" src="https://github.com/user-attachments/assets/9734d609-834f-48cd-b484-55f6e064fd06" />
 
-![Captura Wireshark](print_wireshark.png)
+Contêiner do OWASP Juice Shop em execução localmente na porta 3000 via Docker.
 
+
+
+<img width="380" height="374" alt="print_nmap" src="https://github.com/user-attachments/assets/ea158b55-8437-491f-bba3-55a5b25cbd71" />
+
+ Varredura com Nmap confirmando a porta 3000/tcp aberta e acessível localmente.
+
+
+<img width="673" height="361" alt="print_wireshark" src="https://github.com/user-attachments/assets/18683bed-6e5d-4b12-a112-76d3985dd415" />
+
+Captura de tráfego HTTP (Follow HTTP Stream) revelando credenciais trafegando em texto puro na requisição POST.
 
