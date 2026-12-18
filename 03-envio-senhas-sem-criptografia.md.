@@ -32,6 +32,10 @@ Qualquer pessoa conectada à mesma rede Wi-Fi pública (como em cafés, aeroport
 1. **Habilitar HTTPS (TLS):** Configurar um certificado digital SSL/TLS (via proxy reverso como Nginx ou Caddy na frente da aplicação) para criptografar toda a comunicação entre o navegador e o servidor.
 2. **Bloquear tráfego HTTP puro:** Redirecionar automaticamente qualquer tentativa de acesso via HTTP para HTTPS e ativar o cabeçalho de segurança **HSTS** (*HTTP Strict Transport Security*) para impedir que o navegador envie dados sem criptografia.
 
+![Docker Ativo](docker.png)
+
+![Varredura Nmap](nmap.png)
+
+![Captura Wireshark](wireshark.png)
 
 
-s
