@@ -33,3 +33,5 @@ Qualquer pessoa conectada à mesma rede Wi-Fi pública (como em cafés, aeroport
 2. **Bloquear tráfego HTTP puro:** Redirecionar automaticamente qualquer tentativa de acesso via HTTP para HTTPS e ativar o cabeçalho de segurança **HSTS** (*HTTP Strict Transport Security*) para impedir que o navegador envie dados sem criptografia.
 
 
+
+s
