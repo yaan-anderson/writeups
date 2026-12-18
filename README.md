@@ -1,3 +1,9 @@
+## Índice de Relatórios
+* [01 - Exposição de Arquivo Público no Google Drive](#README.md)
+* [02 - Firewall do Sistema Desativado e Sem Regras (Lynis + UFW/iptables)](02-firewall-linux-lynis.md)
+* [03 - Envio de Senhas sem Criptografia (Docker + Wireshark)](03-envio-senhas-sem-criptografia.md)
+
+  
   O exercício que escolhi para relatar do desafio de 30 dias de Cibersegurança do Turno Zero foi o de criar um arquivo txt e deixar aberto para todos os públicos de forma proposital. Foi feito o upload desse arquivo no google drive e qualquer pessoa poderia acessá-lo com o link, sem logar e sem senha nenhuma.
   
   Antes desse exercício eu acreditava que ao subir um arquivo ele automaticamente ficaria restrito somente para mim e para pessoas autorizadas acessá-lo, sem precisar configurar (sou leigo em praticamente tudo e nunca precisei usar essa ferramenta). No entanto, eu estava equivocado.
